@@ -1,4 +1,4 @@
-**# Azure SDK for .NET** is a set of libraries designed to enable .NET developers to build applications that leverage Microsoft Azure services. The SDK simplifies the process of integrating Azure services into .NET applications, making it easier for developers to utilize cloud capabilities.
+** Azure SDK for .NET** is a set of libraries designed to enable .NET developers to build applications that leverage Microsoft Azure services. The SDK simplifies the process of integrating Azure services into .NET applications, making it easier for developers to utilize cloud capabilities.
 
 # 📖 Table of Contents
 . About Azure SDK for .NET
@@ -83,6 +83,7 @@ This section provides technical insights and resources related to the Azure SDK 
 The Azure SDK for .NET is characterized by:
 
 . Compatibility with modern .NET frameworks and libraries.
+
 . High performance and scalability for cloud applications.
 
 . Strong community support and continuous updates.
