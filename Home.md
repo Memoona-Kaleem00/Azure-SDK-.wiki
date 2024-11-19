@@ -2,14 +2,23 @@
 
 # 📖 Table of Contents
 . About Azure SDK for .NET
+
 . Getting Started
+
 . Customization and Features
+
 . Using the Azure SDK
+
 . Contributing to Azure SDK for .NET
+
 . FAQ
+
 . Community and Support
+
 . Technical Information
+
 . General Characteristics
+
 ## About Azure SDK for .NET
 The Azure SDK for .NET provides a comprehensive set of tools and libraries that facilitate the development of cloud-based applications. This SDK is designed to work seamlessly with various Azure services, offering a consistent programming model and easy integration.
 
