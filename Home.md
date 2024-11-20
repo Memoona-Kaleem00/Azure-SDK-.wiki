@@ -1,6 +1,6 @@
 ** Azure SDK for .NET** is a set of libraries designed to enable .NET developers to build applications that leverage Microsoft Azure services. The SDK simplifies the process of integrating Azure services into .NET applications, making it easier for developers to utilize cloud capabilities.
 
-# 📖 Table of Contents
+#  Table of Contents
 . About Azure SDK for .NET
 
 . Getting Started
@@ -21,7 +21,7 @@
 
 ## About Azure SDK for .NET
 The Azure SDK for .NET provides a comprehensive set of tools and libraries that facilitate the development of cloud-based applications. This SDK is designed to work seamlessly with various Azure services, offering a consistent programming model and easy integration.
-
+Its information is given by the next table.  [ https://docs.google.com/document/d/1vn39PU3Re3g2kHnpKWPsge2S94-62l_W7yXVtVEtXY8/edit?usp=sharing ]
 ### Key Features:
 
 Comprehensive libraries for a wide range of Azure services.
@@ -87,7 +87,8 @@ This section provides technical insights and resources related to the Azure SDK 
 ### Resources:
 
 . Official Documentation: Azure SDK for .NET Documentation
-
+. Project Details Link( Assignment #2) [ https://docs.google.com/spreadsheets/d/1VFUtEe-unTZClIeAL2TlOMgq5i7o_X5jgF9OWXFxhBE/edit?usp=sharing ]
+. SRE lab 02 link [ https://docs.google.com/spreadsheets/d/1VFUtEe-unTZClIeAL2TlOMgq5i7o_X5jgF9OWXFxhBE/edit?usp=sharing ]
 ## General Characteristics
 The Azure SDK for .NET is characterized by:
 
@@ -100,6 +101,6 @@ The Azure SDK for .NET is characterized by:
 
 . Azure SDK GitHub Repository: Azure SDK for .NET
 
-Clone this wiki locally
-. To clone this wiki locally, use the following command:
-git clone https://github.com/Azure/azure-sdk-for-net.wiki.git
+***
+
+***
